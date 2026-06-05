@@ -3,3 +3,7 @@
 # karam dosa 
 * karam 
 * butter 
+
+# panner dosa 
+* panner 
+* dosa batter 
