@@ -8,3 +8,4 @@
 * panner 
 * dosa batter 
 * kaju 
+* mysore masala 
